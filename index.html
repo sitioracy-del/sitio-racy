@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Sítio Racy à venda em Porto Feliz/SP. 7 alqueires, localização estratégica na Rodovia Castelo Branco, ideal para investimento.">
+<title>Sítio Racy à venda – Porto Feliz/SP</title>
+
+<meta name="description" content="Sítio Racy à venda em Porto Feliz/SP. Terreno de 7 alqueires no km 94,5 da Rodovia Castelo Branco, ideal para investimentos em condomínios, hotéis e agroturismo.">
+
+<link rel="canonical" href="https://www.seudominio.com/index.html">
+
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; font-family: 'Arial', sans-serif; }
+  body { line-height:1.6; background:#fff; color:#222; }
+
+  :root {
+    --verde: #1e3d2f;
+    --dourado: #cba135;
+    --branco: #ffffff;
+  }
+
+  a { text-decoration:none; transition:0.3s; }
+  a:hover { opacity:0.8; }
+
+  nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: rgba(30,61,47,0.95);
+    z-index: 100;
+    display: flex;
+    justify-content: center;
+    padding: 12px 0;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+  }
+  nav a {
+    color: var(--branco);
+    margin: 0 10px;
+    font-weight: 600;
+    text-transform: uppercase;
+    cursor: pointer;
+    padding: 8px 18px;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+    background: rgba(255,255,255,0.05);
+    letter-spacing: 0.5px;
+  }
+  nav a:hover {
+    color: var(--dourado);
+    background: rgba(255,255,255,0.15);
+    transform: scale(1.05);
+  }
+
+  #hero {
+    position: relative;
+    height: 75vh;
+    overflow: hidden;
+  }
+  .slide {
+    position: absolute;
+    top:0;
+    left:0;
+    width: 100%;
+    height: 100%;
+    opacity:0;
+    transition: opacity 1.5s ease-in-out;
+  }
+  .slide.active { opacity:1; }
+  .slide img {
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:block;
+  }
+
+  .hero-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: var(--branco);
+    text-align: center;
+    z-index: 5;
+  }
+  .hero-text h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+    font-weight: 800;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.6);
+  }
+  .hero-text p {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    font-weight: 600;
+    text-shadow: 1px 1px 6px rgba(0,0,0,0.6);
+  }
+
+  /* Botão animado */
+  .hero-text a {
+    background-color: var(--dourado);
+    color: var(--verde);
+    padding: 15px 30px;
+    font-weight: bold;
+    border-radius: 20px;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+    animation: pulse 2s infinite;
+  }
+  .hero-text a:hover,
+  .hero-text a:focus {
+    transform: scale(1.1);
+    opacity: 0.95;
+  }
+
+  @keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+  }
+
+  section { padding:48px 20px; max-width:1200px; margin:0 auto; }
+  h2 { color:var(--verde); font-size:2rem; margin-bottom:20px; }
+  p { margin-bottom:15px; font-size:1.15em; }
+
+  .cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:20px; }
+  .card { background:#fff; border:1px solid #ccc; padding:20px; border-radius:10px; text-align:center; }
+  .card h3 { font: size 1.3em; margin-bottom:10px; color:var(--dourado); }
+  .card p { font-size:1em; }
+
+  footer { background:var(--verde); color:var(--branco); text-align:center; padding:30px 20px; }
+  footer a { color:var(--dourado); font-weight:bold; }
+
+  /* Links da seção de contato */
+  #contato a {
+    color: var(--verde);
+    text-decoration: none;
+    transition: 0.3s;
+  }
+  #contato a:hover {
+    color: var(--dourado);
+    opacity: 0.9;
+  }
+
+  @media(max-width:768px){
+    .hero-text h1 { font-size: 2rem; }
+    .hero-text p { font-size: 1.2rem; }
+    nav { flex-wrap: wrap; }
+    nav a { margin: 5px 10px; }
+    .hero-text a { padding: 12px 20px; font-size: 1rem; }
+  }
+
+  @media(max-width:480px){
+    .hero-text a {
+      display: block;
+      width: 80%;
+      margin: 10px auto 0;
+      text-align: center;
+      font-size: 0.95rem;
+      padding: 10px 0;
+    }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="#hero" class="menu-link">Home</a>
+  <a href="#sobre" class="menu-link">Sobre o Imóvel</a>
+  <a href="#investimento" class="menu-link">Potencial de Investimento</a>
+  <a href="#localizacao" class="menu-link">Localização</a>
+  <a href="#contato" class="menu-link">Contato</a>
+  <a href="galeria.html" class="menu-link">Galeria</a>
+</nav>
+
+<header id="hero">
+  <div class="slide active"><img src="imagens-home/1.jpg" alt="Foto aérea do Sítio Racy"></div>
+  <div class="slide"><img src="imagens-home/2.jpg" alt="Piscina do Sítio Racy"></div>
+  <div class="slide"><img src="imagens-home/3.jpg" alt="Casas do Sítio Racy com área verde"></div>
+  <div class="hero-text">
+    <h1>Sítio Racy</h1>
+    <p>Localização estratégica na Rodovia Castelo Branco km 94,5 - Porto Feliz/SP</p>
+    <a href="#contato" id="agendar">Agende uma visita via WhatsApp</a>
+  </div>
+</header>
+
+<section id="sobre">
+  <h2>Sobre o Imóvel</h2>
+  <p><strong>Terreno com 164.673 m², topografia plana.</strong></p>
+  <p>Possui 2 casas, piscina, açude, poço artesiano e rede elétrica.</p>
+  <p>O sítio encontra-se numa região privilegiada, à 22 min do centro de Porto Feliz, cidade em crescimento nos últimos anos.</p>
+  <p>Localizado a apenas 700m da estrada, com acesso rápido à Rodovia Castelo Branco, conectando você a diversos pontos interessantes e valorizando a região.</p>
+  <p><em>Alça de acesso asfaltada. Estrada Municipal.</em></p>
+</section>
+
+<section id="investimento">
+  <h2>Potencial de Investimento</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Condomínios Residenciais</h3>
+      <p>Perfeito para projetos residenciais de médio e alto padrão, aproveitando a localização estratégica, garantindo qualidade de vida e conveniência para futuros moradores.</p>
+    </div>
+    <div class="card">
+      <h3>Hotéis, Spas e Resorts</h3>
+      <p>Ideal para desenvolvimento de empreendimentos turísticos de luxo, com infraestrutura.</p>
+    </div>
+    <div class="card">
+      <h3>Haras e Agroturismo</h3>
+      <p>Espaço perfeito para atividades equestres, experiências rurais e turismo ecológico.</p>
+    </div>
+  </div>
+</section>
+
+<section id="localizacao">
+  <h2>Localização Estratégica</h2>
+  <p>O Sítio Racy está situado em uma localização privilegiada, próximo a pontos estratégicos da região, proporcionando acesso rápido, conveniência e valorização para investimentos ou lazer:</p>
+  <ul>
+    <li>5 min – Fábrica da Toyota do Brasil (km 92) | Sítio no km 94,5 da Rodovia Castelo Branco</li>
+    <li>7 min – Jockey Clube de Sorocaba (km 86,5 da Rodovia Castelo Branco)</li>
+    <li>10 min – Cacau Park, futuro parque temático da Cacau Show (km 84 da Rodovia Castelo Branco)</li>
+    <li>13 min – Complexo Residencial Fazenda Boa Vista com Hotel Fasano (km 102,5 da Rodovia Castelo Branco)</li>
+    <li>24 min – Catarina Fashion Outlet (km 60 da Rodovia Castelo Branco)</li>
+    <li>28 min – Cidade de Sorocaba</li>
+    <li>31 min – Catarina Aeroporto Executivo Internacional (km 62 da Rodovia Castelo Branco)</li>
+  </ul>
+  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3650.123456!2d-47.487!3d-23.201!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94cf0e9d4d0f0d1f%3A0x1234567890abcdef!2sPorto%20Feliz%2C%20SP!5e0!3m2!1spt-BR!2sbr!4v1690000000000" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+</section>
+
+<section id="contato">
+  <h2>Contato</h2>
+  <p><a href="https://wa.me/5511965580161">WhatsApp: (11) 96558-06161</a></p>
+  <p>Email: <a href="mailto:sitioracy@gmail.com">sitioracy@gmail.com</a></p>
+  <p>Instagram: <a href="https://www.instagram.com/sitio.racy/">@sitio.racy</a></p>
+</section>
+
+<footer>
+  <p>© 2025 Sítio Racy – Todos os direitos reservados.</p>
+</footer>
+
+<script>
+  const slides = document.querySelectorAll('.slide');
+  let current = 0;
+  const total = slides.length;
+
+  function showSlide(index){
+    slides.forEach((slide,i)=> slide.classList.remove('active'));
+    slides[index].classList.add('active');
+  }
+
+  function nextSlide(){
+    current = (current+1) % total;
+    showSlide(current);
+  }
+
+  setInterval(nextSlide, 4000);
+
+  document.querySelectorAll('.menu-link').forEach(link => {
+    link.addEventListener('click', function(e){
+      const href = this.getAttribute('href');
+      if(href.startsWith('#')){
+        e.preventDefault();
+        const target = document.querySelector(href);
+        if(target){
+          const offset = 50;
+          const bodyRect = document.body.getBoundingClientRect().top;
+          const elementRect = target.getBoundingClientRect().top;
+          const elementPosition = elementRect - bodyRect - offset;
+          window.scrollTo({ top: elementPosition, behavior: 'smooth' });
+        }
+      }
+    });
+  });
+
+  document.getElementById('agendar').addEventListener('click', function(e){
+    e.preventDefault();
+    const target = document.getElementById('contato');
+    const offset = 50;
+    const bodyRect = document.body.getBoundingClientRect().top;
+    const elementRect = target.getBoundingClientRect().top;
+    const elementPosition = elementRect - bodyRect - offset;
+    window.scrollTo({ top: elementPosition, behavior: 'smooth' });
+  });
+</script>
+
+</body>
+</html>

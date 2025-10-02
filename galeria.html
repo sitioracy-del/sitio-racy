@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Galeria - Sítio Racy</title>
+<meta name="description" content="Confira a galeria de fotos do Sítio Racy em Porto Feliz/SP. Veja a estrutura, a localização e o potencial de investimento.">
+
+<!-- Open Graph -->
+<meta property="og:title" content="Galeria de Fotos do Sítio Racy – Porto Feliz/SP">
+<meta property="og:description" content="Veja as imagens do Sítio Racy: estrutura, localização estratégica na Rodovia Castelo Branco e potencial para investimentos.">
+<meta property="og:image" content="https://www.seudominio.com/img/og-sitio-racy.jpg">
+<meta property="og:url" content="https://www.seudominio.com/galeria.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+
+<link rel="canonical" href="https://www.seudominio.com/galeria.html">
+
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; font-family: 'Arial', sans-serif; }
+  body, html { height:100%; width:100%; }
+  body { background:#f5f5f5; color:#222; }
+
+  :root {
+    --verde: #1e3d2f;
+    --dourado: #cba135;
+    --branco: #ffffff;
+  }
+
+  /* MENU */
+  nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: rgba(30,61,47,0.95);
+    z-index: 100;
+    display: flex;
+    justify-content: center;
+    padding: 16px 0;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+    flex-wrap: wrap; /* necessário para responsividade */
+  }
+
+  nav a {
+    color: #ffffff;
+    margin: 0 10px;
+    font-weight: 600;
+    text-transform: uppercase;
+    cursor: pointer;
+    padding: 8px 18px;
+    border-radius: 12px; /* igual à index */
+    transition: all 0.3s ease;
+    background: rgba(255,255,255,0.05);
+    letter-spacing: 0.5px;
+    text-decoration: none;
+  }
+
+  nav a:hover {
+    color: #cba135; /* dourado */
+    background: rgba(255,255,255,0.15);
+    transform: scale(1.05);
+  }
+
+  @media(max-width:768px){
+    nav a { margin: 5px 10px; } /* responsivo */
+  }
+
+  section { padding:120px 20px 20px; min-height:100vh; display:flex; flex-direction:column; }
+
+  /* GRID ÁLBUNS */
+  .albums {
+    flex:1;
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap:30px;
+    justify-items:center;
+    align-items:stretch;
+    padding-bottom:40px;
+  }
+
+  .album {
+    position: relative;
+    overflow:hidden;
+    cursor:pointer;
+    border-radius:20px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    width:100%;
+    max-width:450px;
+    background:#000;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  }
+
+  .album[data-album="estrutura"],
+  .album[data-album="potencial"] {
+    aspect-ratio: 16/9;
+  }
+
+  .album[data-album="localizacao"] {
+    aspect-ratio: 4/3;
+  }
+
+  .album img {
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    object-fit: cover;
+    display:block;
+    /* Transição suave */
+    transition: transform 0.6s ease-in-out;
+    border-radius:20px;
+  }
+
+  /* A "aproximadinha" no hover */
+  .album:hover img.active {
+    transform: scale(1.08);
+  }
+
+  .album .album-name {
+    position:absolute;
+    color:#fff;
+    font-size:2rem;
+    font-weight:bold;
+    z-index:10;
+    text-shadow: 2px 2px 12px rgba(0,0,0,0.7);
+    pointer-events:none;
+    text-align:center;
+    width:100%;
+    padding:0 10px;
+  }
+
+  /* Animações do slide */
+  .album img.slide-out { transform: translateX(-100%); opacity:0; }
+  .album img.slide-in { transform: translateX(100%); opacity:0; }
+  .album img.active { transform: translateX(0); opacity:1; }
+
+  /* Lightbox */
+  #lightbox {
+    display:none;
+    position:fixed; top:0; left:0; width:100%; height:100%;
+    background: rgba(0,0,0,0.85);
+    justify-content:center; align-items:center;
+    z-index:1000;
+  }
+  #lightbox img { max-width:90%; max-height:80%; border-radius:10px; }
+  #lightbox .prev, #lightbox .next {
+    position:absolute; top:50%; transform:translateY(-50%);
+    font-size:2rem; color:white; background: rgba(0,0,0,0.5);
+    border:none; padding:10px; cursor:pointer; border-radius:50%;
+  }
+  #lightbox .prev { left:20px; }
+  #lightbox .next { right:20px; }
+
+  @media(max-width:768px){
+    .album .album-name { font-size:1.5rem; }
+  }
+  @media(max-width:480px){
+    .album .album-name { font-size:1.2rem; }
+    .albums { gap:20px; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="index.html#hero" class="menu-link">Home</a>
+  <a href="index.html#sobre" class="menu-link">Sobre o Imóvel</a>
+  <a href="index.html#investimento" class="menu-link">Potencial de Investimento</a>
+  <a href="index.html#localizacao" class="menu-link">Localização</a>
+  <a href="galeria.html" class="menu-link">Galeria</a>
+  <a href="index.html#contato" class="menu-link">Contato</a>
+</nav>
+
+<section>
+  <div class="albums">
+    <div class="album" data-album="estrutura">
+      <div class="album-name">Estrutura</div>
+    </div>
+    <div class="album" data-album="localizacao">
+      <div class="album-name">Localização</div>
+    </div>
+    <div class="album" data-album="potencial">
+      <div class="album-name">Potencial</div>
+    </div>
+  </div>
+</section>
+
+<div id="lightbox">
+  <button class="prev">&#10094;</button>
+  <img src="" alt="">
+  <button class="next">&#10095;</button>
+</div>
+
+<script>
+  const albumsData = {
+    estrutura: ["estrutura/1.jpg","estrutura/2.jpg","estrutura/3.jpg","estrutura/4.jpg"],
+    localizacao: ["localizacao/1.jpg","localizacao/2.jpg","localizacao/3.jpg","localizacao/4.jpg"],
+    potencial: ["potencial/1.jpg","potencial/2.jpg","potencial/3.jpg","potencial/4.jpg","potencial/5.jpg"]
+  };
+
+  document.querySelectorAll('.album').forEach(album=>{
+    const key = album.dataset.album;
+    const images = albumsData[key];
+    let index = 0;
+
+    const imgElem = document.createElement('img');
+    imgElem.src = images[0];
+    imgElem.classList.add('active');
+    album.appendChild(imgElem);
+
+    setInterval(()=>{
+      const current = album.querySelector('img.active');
+      let nextIndex = (index +1)%images.length;
+      const nextImg = document.createElement('img');
+      nextImg.src = images[nextIndex];
+      nextImg.classList.add('slide-in');
+      album.appendChild(nextImg);
+
+      setTimeout(()=>{
+        current.classList.add('slide-out');
+        nextImg.classList.remove('slide-in');
+        nextImg.classList.add('active');
+      },50);
+
+      setTimeout(()=>{
+        current.remove();
+      },850);
+
+      index = nextIndex;
+    },3000);
+
+    album.addEventListener('click', ()=>{
+      const lb = document.getElementById('lightbox');
+      lb.style.display='flex';
+      lb.querySelector('img').src = album.querySelector('img.active').src;
+      lb.setAttribute('data-images', JSON.stringify(images));
+      lb.setAttribute('data-index', index);
+    });
+  });
+
+  const lightbox = document.getElementById('lightbox');
+  const lbImg = lightbox.querySelector('img');
+
+  function showLightboxImage(direction){
+    let images = JSON.parse(lightbox.getAttribute('data-images'));
+    let index = parseInt(lightbox.getAttribute('data-index'));
+    if(direction==='next'){ index = (index+1)%images.length; }
+    else if(direction==='prev'){ index = (index-1+images.length)%images.length; }
+    lbImg.src = images[index];
+    lightbox.setAttribute('data-index', index);
+  }
+
+  lightbox.querySelector('.next').addEventListener('click',()=>showLightboxImage('next'));
+  lightbox.querySelector('.prev').addEventListener('click',()=>showLightboxImage('prev'));
+  lightbox.addEventListener('click', (e)=>{
+    if(e.target===lightbox) lightbox.style.display='none';
+  });
+</script>
+
+</body>
+</html>
